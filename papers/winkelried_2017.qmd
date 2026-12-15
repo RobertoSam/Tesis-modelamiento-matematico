@@ -1,0 +1,114 @@
+---
+title: "Winkelried (2017) — Cronología de los ciclos económicos en el Perú: 1992 a 2016"
+---
+
+::: {.callout-note title="PDF oficial consultado por extracción asistida; sin lectura íntegra"}
+El bibliotecario consultó el PDF del BCRP el 15-12-2026 con una herramienta que extrae y resume el
+texto a partir de preguntas. Leyó así el resumen y partes de las secciones 1 a 4, no el artículo completo
+de corrido. Las citas entre comillas y las páginas provienen de esa extracción: hay que cotejarlas en el
+PDF antes de citarlas literalmente.
+:::
+
+## 1. Datos identificadores
+
+| Campo | Detalle |
+|---|---|
+| **Código de ficha** | FB-122 *(numeración correlativa propuesta)* |
+| **Fecha de procesamiento** | 15 de diciembre de 2026 |
+| **Procesado por** | Roberto Samaniego Salcedo (con asistencia de Claude, agente bibliotecario) |
+| **Estado de lectura** | Resumen leído y texto consultado por partes (PDF oficial, extracción asistida); sin lectura íntegra |
+| **Tipo de fuente** | Artículo de la revista del BCRP (fuente institucional) [VERIFICAR: si la revista aplica arbitraje por pares; no se vio su política editorial] |
+
+## 2. Referencia completa (APA 7.ª edición)
+
+Winkelried, D. (2017). Cronología de los ciclos económicos en el Perú: 1992 a 2016. *Revista Estudios Económicos*, (34), 55–76. https://www.bcrp.gob.pe/docs/Publicaciones/Revista-Estudios-Economicos/34/ree-34-winkelried.pdf
+
+> **Verificación (15-12-2026):** autor único, título, revista, número 34, diciembre de 2017 y páginas
+> 55–76 vistos en el PDF de la editorial (bcrp.gob.pe). IDEAS/RePEc (RePEc:rbp:esteco:ree-34-03, base
+> secundaria) coincide. La revista se numera sin volumen. No se vio DOI en el PDF ni en IDEAS.
+
+## 3. Clasificación temática
+
+| Campo | Detalle |
+|---|---|
+| **Área principal** | Fechado del ciclo económico (ciclo clásico, en niveles) |
+| **Área secundaria** | Agregación de puntos de giro; índice de difusión |
+| **Relevancia para la tesis** | **MEDIA-ALTA.** Cronología externa del ciclo de actividad peruano, con datos mensuales |
+| **Frente de la tesis al que aporta** | Estado del arte (antecedentes peruanos) |
+
+## 4. Resumen analítico
+
+**Según el resumen oficial.** Aplica el enfoque «fechar luego agregar» a 145 indicadores mensuales de
+actividad económica peruana. Identifica seis fases contractivas entre 1992 y 2016, que suman entre 75 y
+80 meses (cerca del 25 % de 300), y cinco expansivas (cerca del 75 %). «Se propone, además, un índice de
+difusión que marca claramente el inicio y fin de cada una de estas fases» (p. 55).
+
+**Según las partes consultadas del texto:**
+
+- **Fechado individual (pp. 57–58).** Algoritmo de Bry y Boschan (1971), con ventana de 8 meses, duración
+  mínima de 5 meses para contracciones y 9 para expansiones, sobre el componente tendencia-ciclo del
+  filtro X-11.
+- **Agregación (pp. 59–60, 64–65).** Estimación preliminar con la distancia mediana de Harding y Pagan
+  (2006); estimación final con la moda de la densidad de los puntos de giro (Stock y Watson, 2014).
+- **Índice de difusión (p. 72).** Porcentaje de series en expansión en cada mes. Se calcula a partir de
+  las fases de las series; los puntos de giro agregados sirvieron para ordenar la concordancia, «pero no
+  para calcularlo». Las fases agregadas, a su vez, salen de las modas y no del índice.
+- **Puntos de giro (Cuadro 1, p. 66).** Cinco picos y seis simas:
+
+| Pico | Sima | Duración de la contracción (meses) |
+|---|---|---|
+| anterior a 1992 (sin fecha) | 1992-09 | no reportada |
+| 1995-05 | 1996-04 | 11 |
+| 1998-01 | 1999-03 | 14 |
+| 2000-02 | 2000-12 | 10 |
+| 2008-06 | 2009-06 | 12 |
+| 2013-09 | 2015-12 | 27 |
+
+- **Datos.** Principalmente de la *Nota Semanal* del BCRP. Hay agregados monetarios e indicadores
+  bursátiles entre las categorías, pero el PBI no forma parte de la base y no se analiza un ciclo financiero.
+
+## 5. Conceptos clave (equivalencia de dominio)
+
+| Concepto del documento | Equivalente/aplicación en la tesis (series BCRP) |
+|---|---|
+| «Fechar luego agregar» | Orden inverso al de la tesis: primero se resume la estructura conjunta (PCA/HFC) y luego se data |
+| Puntos de giro en niveles | La tesis no fecha serie por serie; segmenta con Fisher |
+| Índice de difusión | Sin equivalente en la tesis |
+| Concordancia de cada serie con el ciclo de referencia | Distinta de la correlación entre series que usa el PCA |
+
+## 6. Aporte a la tesis, limitaciones y diferenciación
+
+### Aporte
+
+- Antecedente peruano de una cronología mensual obtenida de muchos indicadores.
+- Referencia externa para el tramo 2007–2016. Usarla como episodio de referencia sería una decisión de
+  Roberto (convención de fechado, regla 6): la base del autor incluye series del BCRP que podrían
+  coincidir con las de la tesis. [VERIFICAR: solapamiento de series; no se vio la lista completa]
+
+### Limitaciones
+
+- Fecha el ciclo de actividad, no el financiero, y termina en 2016.
+- Según la consulta, el autor reconoce que todos los indicadores pesan igual y que los servicios están
+  subrepresentados.
+- Ficha sin lectura íntegra del texto.
+
+### Respaldo de lo que atribuye el informe MMC102 (`origin/main`, `02_marco_teorico.md`, línea 11)
+
+| Afirmación del informe | ¿Respaldada? |
+|---|---|
+| 145 indicadores mensuales, 1992–2016; seis contracciones, cerca de la cuarta parte del período | **Sí** (resumen oficial) |
+| Identifica primero los puntos de giro de cada indicador y luego los agrega | **Sí** (resumen y pp. 57–60) |
+| Los agrega «en un índice de difusión, con el que obtiene seis fases contractivas» | **No.** Las fases salen de la agregación de los puntos de giro (modas, Cuadro 1); el índice se propone «además» |
+| Cada indicador se analiza por separado «o en relación bivariada con el producto» | **Parcial.** Lo primero, sí. La relación bivariada es con el ciclo de referencia; el PBI no está en la base |
+
+Redacción compatible con la fuente: «identifica los puntos de giro de cada indicador y los agrega en un
+ciclo de referencia con seis fases contractivas, que suman cerca de la cuarta parte del período; propone,
+además, un índice de difusión».
+
+## 7. Referencias internas relevantes
+
+| Referencia citada | Prioridad | Estado en el proyecto |
+|---|---|---|
+| Bry y Boschan (1971) | Media | Fichada (`bry_boschan_1971`) |
+| Harding y Pagan (2006) | Media | Fichada (`harding_pagan_2006`); qué obra exacta cita el autor no se cotejó |
+| Stock y Watson (2014) | Baja | Sin ficha [VERIFICAR: metadatos no vistos] |

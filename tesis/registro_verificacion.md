@@ -487,6 +487,26 @@ Resolución propuesta para la fusión: tomar la versión de la rama en las nueve
 reponer la remisión al §2.2.7 del informe. No se editó la ficha (no es un dato bibliográfico
 verificado).
 
+### Fichas de dos obras citadas en el informe de `main` (15-12-2026)
+
+Tarea T-1 de `asesoria/2026-12-15_adenda-plan-cierre-iteracion-3c.md`. Ningún `.bib` se modificó
+(espera R-7). Detalle en `auditorias/notas/2026-12-15_bibliotecario.md`.
+
+| Clave | Fuente consultada | Resultado | Estado |
+|---|---|---|---|
+| `winkelried_2017` | PDF oficial del BCRP (extracción asistida, por partes) e IDEAS/RePEc | Autor, título, revista, número 34, diciembre de 2017 y pp. 55–76 coinciden con la entrada de `main`. Sin volumen; DOI no visto | Metadatos verificados; ficha sin lectura íntegra. Pendiente: si la revista aplica arbitraje |
+| `alcaraz_cabello_nivin_2024` | IDEAS/RePEc (base secundaria). Página del BCRP: bloqueo antirrobots. PDF oficial: permiso no respondido | Autores, título, número 2024-022 y año coinciden con la entrada de `main`, solo en base secundaria | `VERIFICAR`: cotejar con la portada del PDF. Ficha preliminar (solo resumen) |
+
+**Afirmaciones del informe por corregir o comprobar** (editor del informe, cuando se decida R-6/R-7):
+
+- `02_marco_teorico.md`, línea 11: Winkelried **no** obtiene las seis fases con el índice de difusión,
+  sino al agregar los puntos de giro; el índice se propone además. Tampoco relaciona cada indicador con
+  el producto, sino con el ciclo de referencia.
+- `01_introduccion.md`, línea 31: que la medición de Alcaraz et al. sea «univariada» no consta en el resumen;
+  tampoco el «por separado o en relación bivariada» de `02_marco_teorico.md`, línea 11. Requiere el PDF.
+- `01_introduccion.md`, línea 7: «no puede, en consecuencia, inferirse» es inferencia del informe, no de la
+  obra.
+
 ### Marcas `\pendiente` no bibliográficas de la tesis LaTeX y recuadros «Pendiente» del informe
 
 Se registran para que cada `\pendiente` tenga su fila. No son referencias y no las cierra el

@@ -1,0 +1,88 @@
+---
+title: "Alcaraz, Cabello y Nivín (2024) — Ciclos crediticios en el Perú"
+---
+
+::: {.callout-warning title="Ficha preliminar: solo resumen"}
+Solo se leyó el resumen, en IDEAS/RePEc (base secundaria). No se accedió al texto: la página del documento
+en el BCRP respondió con un bloqueo antirrobots y el PDF oficial no se pudo abrir (ver la sección 2).
+Esta ficha no describe método, período, datos ni cifras.
+:::
+
+## 1. Datos identificadores
+
+| Campo | Detalle |
+|---|---|
+| **Código de ficha** | FB-121 *(numeración correlativa propuesta)* |
+| **Fecha de procesamiento** | 15 de diciembre de 2026 |
+| **Procesado por** | Roberto Samaniego Salcedo (con asistencia de Claude, agente bibliotecario) |
+| **Estado de lectura** | Resumen leído (IDEAS/RePEc); texto completo no consultado |
+| **Tipo de fuente** | Documento de trabajo del BCRP (fuente institucional; no es artículo de revista) |
+
+## 2. Referencia completa (APA 7.ª edición)
+
+Alcaraz, C., Cabello, M., & Nivín, R. (2024). *Ciclos crediticios en el Perú* (Documento de Trabajo N.º 2024-022). Banco Central de Reserva del Perú. https://ideas.repec.org/p/rbp/wpaper/2024-022.html [VERIFICAR: todos los datos vistos solo en IDEAS/RePEc; falta cotejarlos con la portada del PDF del BCRP]
+
+> **Verificación (15-12-2026):** IDEAS/RePEc (RePEc:rbp:wpaper:2024-022) registra a Cristian Alcaraz (Fondo
+> Latinoamericano de Reservas), Miguel Cabello (CUNEF Universidad) y Rafael Nivín (BCRP), el título, la
+> serie, el número 2024-022 y la fecha 2024/12. No muestra DOI.
+> La página oficial (investigacion.bcrp.gob.pe, wp-2024-022) devolvió un bloqueo antirrobots (Incapsula)
+> sin metadatos. El PDF oficial que enlaza IDEAS (bcrp.gob.pe, documento-de-trabajo-022-2024.pdf) no se
+> abrió: el permiso no fue respondido. No se buscó otra ruta. El buscador muestra la página del
+> BCRP con el título «Credit cycles in Perú», compatible con el título en español.
+
+## 3. Clasificación temática
+
+| Campo | Detalle |
+|---|---|
+| **Área principal** | Ciclo crediticio en el Perú |
+| **Área secundaria** | Política macroprudencial |
+| **Relevancia para la tesis** | **ALTA** *(preliminar)*. Antecedente peruano directo sobre ciclos del crédito |
+| **Frente de la tesis al que aporta** | Planteamiento del problema y estado del arte |
+
+## 4. Resumen analítico
+
+**Según el resumen (IDEAS/RePEc):**
+
+- Mide los ciclos del crédito en logaritmos y como razón del PBI, por tipo de crédito y por moneda.
+- El crédito en moneda extranjera presenta al menos un ciclo más que el crédito en moneda nacional, por
+  lo que conviene seguir tanto el agregado como sus componentes.
+- «Las distintas medidas cíclicas del crédito no sugieren una alta correlación dinámica con el ciclo del
+  PBI». Por ello, una medida macroprudencial basada en el ciclo del PBI como aproximación del ciclo del
+  crédito «podría limitar su efectividad para atenuar eventos de sobrecalentamiento del crédito».
+
+El resumen no indica técnica de extracción del ciclo, tratamiento univariado ni período muestral.
+
+## 5. Conceptos clave (equivalencia de dominio)
+
+| Concepto del documento | Equivalente/aplicación en la tesis (series BCRP) |
+|---|---|
+| Ciclo crediticio por tipo y moneda | Series de crédito del panel de la tesis, analizadas en conjunto con las demás |
+| Correlación dinámica con el ciclo del PBI | La tesis no la calcula en la ventana móvil; usa correlaciones entre todas las series |
+
+## 6. Aporte a la tesis, limitaciones y diferenciación
+
+### Aporte
+
+- Respalda, en el caso peruano, que el ciclo del PBI no aproxima bien el ciclo del crédito.
+
+### Limitaciones
+
+- Solo resumen y solo en base secundaria: citar con `\verificar`.
+- Trata el ciclo del crédito, no el ciclo financiero en sentido amplio.
+
+### Respaldo de lo que atribuye el informe MMC102 (`origin/main`)
+
+| Afirmación del informe | ¿Respaldada? |
+|---|---|
+| Los ciclos crediticios no presentan una correlación dinámica fuerte con el del PBI (`01_introduccion.md`, líneas 7 y 31; `02_marco_teorico.md`, línea 11) | **Sí**, por el resumen. «Muestran» es más fuerte que «no sugieren» |
+| Una medida macroprudencial basada en el ciclo del PBI podría tener efectividad limitada (`01`, línea 7) | **Sí**, por el resumen |
+| «En consecuencia», la fase del ciclo financiero no puede inferirse del ciclo del producto (`01`, línea 7) | **No es de la obra:** es una inferencia del informe, que pasa del crédito al ciclo financiero y de «no alta correlación» a «no puede» |
+| «Su medición es, sin embargo, univariada» (`01`, línea 31) | **No comprobable.** El resumen no lo dice; requiere el PDF |
+| Cada indicador se analiza por separado o en relación bivariada con el producto; no se modela la estructura conjunta (`02`, línea 11) | **No comprobable** con el resumen |
+
+Las dos últimas sostienen la justificación práctica y el vacío del informe: son lo primero que hay que
+cotejar en el PDF.
+
+## 7. Referencias internas relevantes
+
+No se vio la lista de referencias [VERIFICAR: requiere el PDF].
