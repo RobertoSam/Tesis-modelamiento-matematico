@@ -9,7 +9,7 @@ title: "Borio (2014) — The financial cycle and macroeconomics: What have we le
 | **Código de ficha** | FB-070 *(numeración correlativa propuesta; verificar contra las fichas existentes)* |
 | **Fecha de procesamiento** | 7 de noviembre de 2026 |
 | **Procesado por** | Roberto Samaniego Salcedo (con asistencia de Claude, agente bibliotecario) |
-| **Estado de lectura** | Resumen leído (versión publicada en RePEc/EconPapers y versión de documento de trabajo en el BIS); texto completo no consultado |
+| **Estado de lectura** | Resumen leído (versión publicada en RePEc/EconPapers y versión de documento de trabajo en el BIS); texto completo no consultado. Intento del 16-12-2026: el PDF del documento de trabajo no se pudo abrir (sección 2) |
 | **Tipo de fuente** | Artículo de revista con revisión por pares (ensayo) |
 
 ## 2. Referencia completa (APA 7.ª edición)
@@ -17,6 +17,11 @@ title: "Borio (2014) — The financial cycle and macroeconomics: What have we le
 Borio, C. (2014). The financial cycle and macroeconomics: What have we learnt? *Journal of Banking & Finance*, *45*, 182–198. https://doi.org/10.1016/j.jbankfin.2013.07.031
 
 > **Verificación:** Registro de Crossref (api.crossref.org, consultado el 2026-11-07): autor (Claudio Borio), título, revista, volumen 45, páginas 182–198, agosto de 2014, editorial Elsevier, DOI. El DOI resuelve en doi.org hacia el identificador de Elsevier S0378426613003063 (ScienceDirect no fue accesible). Versión previa: BIS Working Paper 395, 10 de diciembre de 2012 (página del BIS leída). El resumen se leyó en la página del BIS y en EconPapers (secundaria, solo para localizar).
+>
+> **Intento de lectura (16-12-2026):** el PDF del WP 395 (bis.org/publ/work395.pdf) no se abrió: el permiso de
+> acceso no fue respondido y no se buscó otra copia. Se releyeron los resúmenes del WP (página del BIS) y del
+> artículo (EconPapers), en copias almacenadas que un modelo resume (WebFetch). [VERIFICAR: contenido del texto, en el
+> WP y en el artículo; no se sabe si difieren]
 
 ## 3. Clasificación temática
 
@@ -54,7 +59,28 @@ Borio, C. (2014). The financial cycle and macroeconomics: What have we learnt? *
 ### Limitaciones (relevantes para la adaptación)
 
 - Solo se leyó el resumen: **no se le atribuyen** cifras de duración ni la lista concreta de hechos estilizados hasta leer el texto (la página del BIS que devolvió la sesión era la ficha del documento, no el PDF).
-- Evidencia centrada en economías avanzadas.
+- [VERIFICAR: ámbito geográfico de la evidencia; el resumen no lo indica]
+
+### Respaldo de lo que atribuye el informe MMC102 (`origin/main`, 16-12-2026)
+
+«Drehmann et al.» es el BIS WP 380, según su ficha (`drehmann_borio_tsatsaronis_2012`); de ese PDF, la consulta
+de hoy solo devolvió el resumen.
+
+| Afirmación atribuida a Borio (2014) | Ubicación | ¿En el resumen de Borio? | ¿En Drehmann et al. (2012)? |
+|---|---|---|---|
+| El ciclo financiero importa para entender las fluctuaciones económicas y tiene rasgos empíricos propios | idea general | **Sí** | Sí |
+| Alternancia de expansión y contracción del crédito y de los precios de los activos | `01`:7; `02`:46 (sin cita directa) | No consta | Aproximada: crédito, crédito/PBI y precios **inmobiliarios**, no activos en general |
+| Duración mayor que la del ciclo económico | `01`:7; `02`:46 | No consta | Sí (resumen y ficha) |
+| Siete economías desarrolladas; crédito, crédito/PBI y precios inmobiliarios; puntos de giro y filtros | `02`:9 | No consta | Sí (ficha) |
+| Componente de 8 a 30 años, frente a 1 a 8 años del ciclo económico | `02`:9 y 46 | No consta | Sí (ficha) |
+| Duración media de unos 16 años | `02`:9 | No consta | **No consta en la ficha**, que registra un aumento de unos 11 a unos 20 años desde mediados de los 80 |
+| Los máximos coinciden con crisis bancarias | `01`:7; `02`:9 | No consta | Sí (ficha: 10 crisis de origen doméstico, cerca de un máximo). El resumen dice «financial crises» |
+| Precios bursátiles excluidos por covariar menos | `02`:46; `03`:43 | No consta | Sí (ficha). El resumen solo dice que no encajan bien |
+| Componente inmobiliario como parte del ciclo | `02`:46; `03`:43 | No consta | Sí (ficha) |
+
+**Veredicto:** salvo la idea general, nada de esto es comprobable en Borio con lo leído. No consta que sea
+falso. Mientras no se lea el texto, lo respaldado se puede citar a Drehmann et al. (2012), que ya está en el
+`.bib` único; la media de 16 años queda sin fuente comprobada.
 
 ## 7. Referencias internas relevantes
 

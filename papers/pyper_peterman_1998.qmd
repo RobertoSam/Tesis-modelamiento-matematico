@@ -14,13 +14,19 @@ para sostener una afirmación sustantiva hay que leer el texto y completar las s
 | **Código de ficha** | FB-037 *(numeración correlativa propuesta; verificar contra las fichas existentes)* |
 | **Fecha de procesamiento** | 20 de octubre de 2026 |
 | **Procesado por** | Roberto Samaniego Salcedo (con asistencia de Claude, agente bibliotecario) |
-| **Estado de lectura** | No leído — localizado (preliminar) |
+| **Estado de lectura** | No leído — localizado (preliminar). Nuevo intento el 16-12-2026, sin acceso al texto |
 
 ## 2. Referencia completa (APA 7.ª edición)
 
 Pyper, B. J., & Peterman, R. M. (1998). Comparison of methods to account for autocorrelation in correlation analyses of fish data. *Canadian Journal of Fisheries and Aquatic Sciences, 55*, 2127–2140. https://doi.org/10.1139/f98-104
 
 > **Verificación:** La página de la editorial (Canadian Science Publishing, cdnsciencepub.com/doi/10.1139/f98-104) aparece en el buscador con este título y el DOI en su dirección; no se pudo abrir (2026-10-20). Autores y año según FishBase; volumen 55 y páginas 2127–2140 según la bibliografía de arXiv:2401.02387 (fuente secundaria). Existe una fe de erratas del artículo (título localizado en ResearchGate, no consultado). **Verificar volumen, páginas y la fe de erratas.**
+>
+> **Intento del 16-12-2026:** doi.org no se abrió (permiso no respondido) y Crossref está fuera de la red de la
+> sesión (403). Una segunda fuente, revisada por pares pero secundaria, da el mismo volumen y páginas: la lista de
+> referencias de Boehme, Lonergan y Todd (2014), *Marine Ecology Progress Series*, 516, 7–22
+> (https://doi.org/10.3354/meps11023), consultada en el repositorio de la Universidad de St Andrews. La fe de erratas no se localizó.
+> [VERIFICAR: volumen, páginas, número y fe de erratas en la editorial]
 
 ## 3. Clasificación temática
 
@@ -41,6 +47,20 @@ No consultado en esta iteración.
 
 No consultado en esta iteración. **No se comprobó** que la fórmula del código, $1/n_{\text{ef}} = 1/n + (2/n)\sum_{j=1}^{J}\frac{n-j}{n}\rho_x(j)\rho_y(j)$ con $J=\lfloor n/5\rfloor$, sea la de este artículo. Una fuente secundaria (arXiv:2401.02387, ec. 3) atribuye a Quenouille (1947) una expresión de la misma estructura sumada sobre todos los rezagos, sin el truncamiento en $n/5$, y cita a Pyper y Peterman (1998) solo como extensión del enfoque de Bartlett (1946).
 
+**Indicio secundario sobre el truncamiento (16-12-2026).** Boehme et al. (2014, sección «Effective degrees of freedom»)
+declaran seguir las ecuaciones 1, 6 y 7 de Pyper y Peterman (1998). Según la extracción asistida (WebFetch, un modelo resume el PDF):
+
+- suman las autocorrelaciones de los rezagos 1 a un quinto de la serie, y parecen atribuir ese límite a Pyper y Peterman;
+- acotan el tamaño efectivo para que no supere el de la muestra, y atribuyen esa cota a Pyper y Peterman;
+- las ecuaciones salieron ilegibles: no se pudo ver si cada rezago lleva el peso $(n-j)/n$.
+
+Es compatible con $J=\lfloor n/5\rfloor$ y con la cota $n_{\text{ef}}\le n$ del código, pero **no lo demuestra**: falta
+el artículo. Tampoco se sabe si el límite es original suyo o lo toma de otra obra.
+
+**Discrepancia entre el informe y el código.** El informe MMC102 (`origin/main`, `02_marco_teorico.md`:97) escribe la suma
+**sin** el peso $(n-j)/n$; `src/series_tiempo.py` (`n_efectivo`) y `R/ciclo_financiero_final.Rmd` lo incluyen. Solo
+una de las dos formas puede ser la que se atribuye al artículo, o son dos variantes. El informe tampoco da el valor de $J$ ni la cota.
+
 ## 5. Conceptos clave (equivalencia de dominio)
 
 | Concepto del trabajo | Equivalente/aplicación en la tesis (series BCRP) |
@@ -51,7 +71,7 @@ No consultado en esta iteración. **No se comprobó** que la fórmula del códig
 
 ### Aporte
 
-- Fuente candidata del truncamiento $J=\lfloor n/5\rfloor$; si no lo contiene, el truncamiento es una elección propia y debe declararse así.
+- Fuente candidata (con un indicio secundario, sección 4) del truncamiento $J=\lfloor n/5\rfloor$; si no lo contiene, el truncamiento es una elección propia y debe declararse así.
 
 ### Limitaciones (relevantes para la adaptación)
 

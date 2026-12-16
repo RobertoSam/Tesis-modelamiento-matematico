@@ -151,13 +151,14 @@ validación y no como variable objetivo de modelamiento.
 - Florián, D., & Martínez, M. (2019). Identificación y fechado del
   ciclo económico en el Perú a partir de un modelo de componentes no
   observables: 1980-2018. *Revista Moneda*, (179), 25–30. BCRP.
+- Winkelried, D. (2017). Cronología de los ciclos económicos en el
+  Perú: 1992 a 2016. *Revista Estudios Económicos*, (34), 55–76. BCRP.
+  Metadatos verificados el 15-12-2026 en el PDF del BCRP (autor único);
+  ver [la ficha](winkelried_2017.qmd), sin lectura íntegra del texto.
 
 > **PENDIENTE DE VERIFICACIÓN (no citar en el cuerpo de la tesis sin
 > confirmar):**
 >
-> - Paper de Winkelried en la *Revista de Estudios Económicos* del
->   BCRP (No. 34) sobre cronología de ciclos económicos en el Perú.
->   Verificar título completo, año y coautoría.
 > - Terrones, M., & Calderón, C. *El ciclo económico en el Perú*.
 >   GRADE, Serie Documentos de Trabajo. Verificar año y número exacto
 >   de documento.

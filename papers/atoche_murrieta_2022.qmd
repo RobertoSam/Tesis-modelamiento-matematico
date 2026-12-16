@@ -9,7 +9,7 @@ title: "Atoche Murrieta (2022) — Estimación del ciclo financiero con métodos
 | **Código de ficha** | FB-058 *(numeración correlativa propuesta; verificar contra las fichas existentes)* |
 | **Fecha de procesamiento** | 24 de octubre de 2026 |
 | **Procesado por** | Roberto Samaniego Salcedo (con asistencia de Claude, agente bibliotecario) |
-| **Estado de lectura** | Texto parcial leído (capítulos 1 a 5.2 del PDF; no se vieron las referencias ni las conclusiones) |
+| **Estado de lectura** | Texto parcial leído (capítulos 1 a 5.2 del PDF; no se vieron las referencias ni las conclusiones). Intento del 16-12-2026 de leer el resto: bloqueado (sección 2) |
 | **Tipo de fuente** | Tesis de maestría (repositorio institucional; antecedente peruano directo) |
 
 ## 2. Referencia completa (APA 7.ª edición)
@@ -17,6 +17,11 @@ title: "Atoche Murrieta (2022) — Estimación del ciclo financiero con métodos
 Atoche Murrieta, L. K. (2022). *Estimación del ciclo financiero utilizando métodos de análisis exploratorios: Aplicación a Perú en el periodo 2000-2020* [Tesis de maestría, Pontificia Universidad Católica del Perú]. Repositorio de Tesis PUCP. http://hdl.handle.net/20.500.12404/23378
 
 > **Verificación:** Registro del Repositorio PUCP (repositorio.pucp.edu.pe, ítem 123456789/186665) leído el 2026-10-24: autora «Atoche Murrieta, Lilian Katherine», fecha 2022-09-22, handle 20.500.12404/23378, licencia CC BY-NC 2.5 Perú. Portada del PDF (tesis.pucp.edu.pe): «Tesis para obtener el grado académico de Magíster en Estadística», Escuela de Posgrado, asesor Sergio Camiz, Lima, 2022. **Discrepancia del título:** la portada dice «periodo 2000-2020» y el registro, «periodo 2000-2021». APA toma el título de la obra; se usa el de la portada y queda `VERIFICAR`.
+>
+> **Intento de lectura (16-12-2026):** el PDF del repositorio (tesis.pucp.edu.pe) respondió con un bloqueo antirrobots
+> (Anubis, «Access Denied»); la dirección del handle no se abrió porque el permiso no fue respondido. No se
+> buscó otra ruta. Solo se vio el registro de repositorio.pucp.edu.pe, en una copia almacenada que resume un
+> modelo (WebFetch). [VERIFICAR: final del capítulo 5, conclusiones y referencias]
 
 ## 3. Clasificación temática
 
@@ -60,6 +65,23 @@ Tres componentes: una de largo plazo (evolución del sistema financiero), otra d
 - Título con dos versiones del periodo (portada y registro).
 - Las series y el periodo difieren de los de la tesis; las comparaciones deben ser cualitativas.
 - No se leyeron las referencias: no se sabe si cita a Camiz y Diblasi (2013).
+
+### Respaldo de lo que atribuye el informe MMC102 (`origin/main`, 16-12-2026)
+
+La lectura del 24-10-2026 no anotó ninguna partición de Fisher ni el índice de Caliński y Harabasz, pero no
+consta que se buscaran, y no llegó al final. El registro del repositorio no menciona ninguno de los dos. El silencio de
+ambos no prueba la ausencia.
+
+| Afirmación atribuida a Atoche Murrieta (2022) | Ubicación | ¿Respaldada? |
+|---|---|---|
+| PCA, HFC y análisis evolutivo con indicadores del BCRP; tres componentes | `02`:17 | **Sí** (ficha y resumen) |
+| HFC «y su versión evolutiva», «sus versiones evolutivas» | `02`:17; `01`:29 | **Ambigua.** Solo consta el PCA evolutivo; una HFC evolutiva no consta |
+| Parte la trayectoria con Fisher y elige el número de cortes con Caliński y Harabasz | `01`:13; `02`:25 | **No comprobable.** Sí consta en `camiz_cerda_atoche_2026` |
+| No contrasta la partición con series simuladas ni la evalúa por remuestreo | `01`:13 y 29; `02`:25 | **No comprobable.** Si no hay partición, la frase carece de objeto |
+| No examina representaciones no lineales | `01`:13 y 29 | **Parcial:** el resumen solo enumera métodos factoriales; falta ver el resto |
+| El período termina en 2020 | `01`:13; `02`:25 | **Sí** según la portada y el texto; el registro dice 2021 |
+
+Mientras no se lea el PDF, la elección de cortes solo puede atribuirse a Camiz et al. (2026).
 
 ## 7. Referencias internas relevantes
 
