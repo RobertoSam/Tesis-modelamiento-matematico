@@ -39,6 +39,8 @@ El 27-11-2026 (vuelta 2 de 3c, fase 0, tareas F0-5 y F0-6, sobre `402f6f3`) se i
 de la vuelta 2: Camiz y Spada, `.bib` de `main` y fichas en conflicto (27-11-2026)»).
 El 16-12-2026 (tras la auditoría del informe MMC102 firmado) se registraron sus verificaciones pendientes
 (sección «Verificaciones pendientes del informe MMC102 firmado (16-12-2026)»).
+El 17-12-2026 se leyeron completos Camiz y Spada (2024) y Winkelried (2017) y se emitió veredicto de lo que
+se les atribuye (sección «Lectura completa de Camiz y Spada y de Winkelried (17-12-2026)»).
 Las marcas se contaron con
 `git grep`, no a mano (sección «Conteo de marcas abiertas», al final).
 
@@ -83,7 +85,7 @@ edición. Abreviaturas de la columna «Marcas en los documentos»:
 | `eckart_young_1936` | Eckart y Young (1936), *Psychometrika*, 1(3), 211–218 | Metadatos verificados en Cambridge Core. Pendiente de contenido: la condición de unicidad (p. 216) quedó cortada en la copia leída | Tesis e Informe: cap. 2, «Definición y propiedad de reconstrucción» (`sec:pca`; `v2-ey`) | Cerrado (metadatos); contenido parcial |
 | `jolliffe_2002` | Jolliffe (2002), *Principal component analysis*, 2.ª ed., Springer | Metadatos verificados en SpringerLink (DOI 10.1007/b98835). Texto no consultado: **no se verificó la página del umbral 0,7** que le atribuyen Camiz et al. (2020) | Tesis: cap. 2, «Definición y propiedad de reconstrucción» (`sec:pca`), cita como obra general con `\verificar` (sustituye al `\pendiente` de 3a). Informe: `v2-jol` | Cerrado (metadatos, 24-10-2026); contenido no consultado |
 | `denimal_2007` | Denimal (2007), *JSFdS & Revue de statistique appliquée*, 148(2), 29–63; Denimal (2001) | 2007: metadatos y resumen verificados en Numdam; **corrige** el título, la revista y las páginas que daba la ficha de Camiz et al. (2020). 2001: según la bibliografía de Denimal (2007), es una presentación en el 10.º ASMDA (Compiègne, 12–15 de junio de 2001) sin actas localizadas: sin ficha. **11-11-2026:** dos búsquedas más (título en inglés con «ASMDA Compiègne proceedings»; «ASMDA 2001» con «Applied Stochastic Models and Data Analysis» y Denimal) solo devuelven Denimal (2007) y otra ponencia del mismo congreso (Lorga da Silva, Bacelar-Nicolau y Saporta, página del CNAM), sin datos de actas: siguen sin verse editorial, páginas o ISBN. **15-11-2026:** dos búsquedas más de las actas del ASMDA 2001 (editores y UTC; «Applied Stochastic Models and Data Analysis» 2001 Compiègne con ISBN) sin registro pertinente; un registro de Serval (UNIL) no se pudo abrir (permiso no respondido). **Pedido:** que Roberto solicite la referencia al Dr. Camiz | 2007: Tesis, cap. 2, «Clasificación Factorial Jerárquica» (`sec:hfc`), citada sin marca; Informe, nota `v2-c20` (sin `VERIFICAR`). 2001: Tesis, `\pendiente` en `sec:hfc`; Informe, `[CITA PENDIENTE]` dentro de la nota `v2-c20` | Cerrado (2007, metadatos; contenido: solo resumen); 2001 pendiente de fichar |
-| `camiz_diblasi_2013` | Camiz y Diblasi (2013), *Evolutionary principal component analysis*, ponencia, XLI Coloquio Argentino de Estadística, Mendoza | **24-11-2026 (M-03 d): fichada.** Roberto leyó el texto completo el 7-11-2026 (PDF «Camiz Diblasi 2013 XLI CAE.pdf», carpeta del asesor; ficha de `main`, `63c6914`), lo que cierra el pedido al Dr. Camiz. Metadatos solo del PDF; una octava búsqueda (24-11-2026) tampoco halló actas, ISBN ni URL: queda `verificar` en el `.bib`. Historial: **No localizada** (24-10-2026) tras cuatro búsquedas (título, autores, «Coloquio Argentino de Estadística», «evolutionary PCA»). La única descripción («Actas Coloquio Argentino de Estadística») viene del anexo C del manuscrito `camiz_cerda_atoche_2026`, no verificado. Atoche Murrieta (2022) usa pesos gaussianos (*k* = 3) sin citarla en la parte leída. El 09-11-2026 se hicieron dos búsquedas más («Camiz» «Diblasi» con «componentes principales evolutivo» y «actas»; «Sergio Camiz Angela Diblasi 2013 Coloquio Argentino de Estadística»), sin resultado pertinente: siguen sin verse el título, el lugar y las actas. El nombre de pila «Angela» es solo el término de búsqueda, no un dato verificado. **15-11-2026:** una búsqueda más (ventana móvil, ponderación gaussiana, Coloquio Argentino de Estadística) llevó a las actas de E-ICES 8 (CNEA, 2013, ISBN 978-987-1323-33-3; evento de 2012): su índice, completo, tiene tres trabajos con Camiz y ninguno con Diblasi ni sobre análisis evolutivo; descartadas. **Pedido:** que Roberto solicite la referencia o el PDF al Dr. Camiz | Tesis: `\pendiente` en cap. 2, `sec:ea-factoriales` (`02_estado_arte.tex:302`), y en cap. 3 (`03_marco_teorico.tex:778`) (marco teórico, ponderación de las ventanas); listado en cap. 7. Informe: `[CITA PENDIENTE]` en la sección de EPCA | Fichada (24-11-2026); entrada en el `.bib` con `verificar` (datos de edición). Los `\pendiente` pueden pasar a cita con `\verificar` (redactor) |
+| `camiz_diblasi_2013` | Camiz y Diblasi (2013), *Evolutionary principal component analysis*, ponencia, XLI Coloquio Argentino de Estadística, Mendoza | **24-11-2026 (M-03 d): fichada.** Roberto leyó el texto completo el 7-11-2026 (PDF «Camiz Diblasi 2013 XLI CAE.pdf», carpeta del asesor; ficha de `main`, `63c6914`), lo que cierra el pedido al Dr. Camiz. Metadatos solo del PDF; una octava búsqueda (24-11-2026) tampoco halló actas, ISBN ni URL: queda `verificar` en el `.bib`. Historial: **No localizada** (24-10-2026) tras cuatro búsquedas (título, autores, «Coloquio Argentino de Estadística», «evolutionary PCA»). La única descripción («Actas Coloquio Argentino de Estadística») viene del anexo C del manuscrito `camiz_cerda_atoche_2026`, no verificado. Atoche Murrieta (2022) usa pesos gaussianos (*k* = 3) sin citarla en la parte leída. El 09-11-2026 se hicieron dos búsquedas más («Camiz» «Diblasi» con «componentes principales evolutivo» y «actas»; «Sergio Camiz Angela Diblasi 2013 Coloquio Argentino de Estadística»), sin resultado pertinente: siguen sin verse el título, el lugar y las actas. El nombre de pila «Angela» es solo el término de búsqueda, no un dato verificado. **15-11-2026:** una búsqueda más (ventana móvil, ponderación gaussiana, Coloquio Argentino de Estadística) llevó a las actas de E-ICES 8 (CNEA, 2013, ISBN 978-987-1323-33-3; evento de 2012): su índice, completo, tiene tres trabajos con Camiz y ninguno con Diblasi ni sobre análisis evolutivo; descartadas. **Pedido:** que Roberto solicite la referencia o el PDF al Dr. Camiz | Tesis: `\pendiente` en cap. 2, `sec:ea-factoriales` (`02_estado_arte.tex:302`), y en cap. 3 (`03_marco_teorico.tex:778`) (marco teórico, ponderación de las ventanas); listado en cap. 7. Informe: `[CITA PENDIENTE]` en la sección de EPCA | Fichada (24-11-2026); entrada en el `.bib` con `verificar` (datos de edición). Los `\pendiente` pueden pasar a cita con `\verificar` (redactor). **17-12-2026:** Camiz y Spada (2024, p. 23) citan las actas: «Trabajos Completos», 16–18 de octubre de 2013, Universidad de Cuyo, CD-ROM, pp. 680–685 (dato secundario; sin editor ni ISBN) |
 | `tukey_1977` | Tukey (1977), *Exploratory data analysis*, Addison-Wesley | Metadatos verificados en dos catálogos (Universidad de Patras; Universidad de Carleton). Sin ISBN ni extensión. Texto no consultado: solo para el encuadre general | Tesis: cap. 2, «El algoritmo `aede`», `\verificar` (sustituye al `\pendiente` de 3a). Informe: `v2-tuk` | Cerrado (metadatos, 24-10-2026); contenido no consultado |
 | `lavit_1988` | Lavit (1988), *Analyse conjointe de tableaux quantitatifs*, Masson | Título, editorial, lugar, año y colección verificados en el catálogo de la Universidad de Patras, cuyo campo de autor está vacío. Autoría tomada de la *Three-Mode Bibliography* (Leiden). Falta la autoría en un catálogo y el ISBN | Tesis: cap. 2, «Comparación de configuraciones» (`sec:comparacion`), `\verificar` (sustituye al `\pendiente` de 3a). Informe: `v2-lav`. **15-11-2026:** para el STATIS dual se fichó además `lavit_et_al_1994` (ver «Pendientes bibliográficos (15-11-2026)») | Fichada (preliminar); pendiente (autoría) |
 | `tucker_1951` | Tucker (1951), *A method for synthesis of factor analysis studies* (PRS Report 984) | Autor, año, título, número del informe y extensión (120 p.) verificados en el repositorio de publicaciones de ETS. Falta: **entidad emisora y lugar** (el registro de ETS no los da; la lectura «Personnel Research Section, Department of the Army» no se vio en fuente oficial ni se halló registro en DTIC); no hay DOI. Texto no consultado: **no se comprobó que el informe defina el coeficiente de congruencia**; la atribución es la habitual | Tesis: cap. 2, «Comparación de configuraciones», `def:tucker` (`\verificar`). Informe: `@def-tucker` (`v2-tk`). RmdF: 2.5, «Diagnóstico: el PCA de las series sin su tendencia lineal». Rmd: sección 2, nota sobre los umbrales de congruencia | Fichada (preliminar, 20-10-2026); pendiente |
@@ -388,7 +390,7 @@ en `tesis/informe_preliminar_uni/referencias_extra.bib`):
 | `fisher_1958` | Combinada (rama + `main`) | Páginas: en el artículo (lectura de Roberto). Vol., núm. y DOI: título de la página de Taylor & Francis (20-10-2026) | Completa (Roberto, 8-11-2026) | Se retira `verificar` | Abrir la editorial o doi.org (bloqueados) | **Cerrado** (antes «Pendiente», preliminar) |
 | `horn_1965` | Combinada (rama + `main`) | Cambridge Core y SpringerLink (20-10-2026) | Completa (Roberto, 8-11-2026) | Sin cambios | — | **Cerrado** (antes «contenido: solo resumen») |
 | `congreso_2018` | Sin cambios: la versión de la rama ya contiene la corrección de `main` (D18) y la amplía | — | — | Sin cambios | Texto de la resolución en *El Peruano* | Igual que antes |
-| `camiz_spada_2024` | FB-116, nueva | Título: página de la revista vista en el buscador (artículo 2455 = sufijo del DOI). Vol. 49(1), pp. 13–23 y DOI: solo del PDF. doi.org y la revista: permiso no respondido | Parcial (Roberto, 8-11-2026) | Agregada (con `verificar`) | Cotejo en doi.org o la revista; resultados completos | Fichada. **Contradice** el vacío 2 de `02_estado_arte.tex` (no hay EHFC publicada): decide Roberto |
+| `camiz_spada_2024` | FB-116, nueva | Título: página de la revista vista en el buscador (artículo 2455 = sufijo del DOI). Vol. 49(1), pp. 13–23 y DOI: solo del PDF. doi.org y la revista: permiso no respondido | Parcial (Roberto, 8-11-2026) | Agregada (con `verificar`) | Cotejo en doi.org o la revista; resultados completos | Fichada. **Contradice** el vacío 2 de `02_estado_arte.tex` (no hay EHFC publicada): decide Roberto **17-12-2026:** texto completo leído y metadatos comprobados en el artículo; `verificar` del `.bib` por retirar (R-7) |
 | `abdi_2010` | FB-117, nueva | SAGE Knowledge (editorial): entrada «Congruence», Salkind (Ed.), 2010, pp. 223–229, DOI 10.4135/9781412961288.n71. Autor y subtítulo: solo del PDF | Completa (Roberto, 7-11-2026) | No (la tesis no la necesita; el RV se cita con `robert_escoufier_1976`) | — | Fichada; metadatos cerrados |
 | `camiz_2021_pca` | FB-118, nueva | No aplica (material no publicado) | Parcial (Roberto, 7-11-2026) | No (no citable) | — | Fichada como exploración |
 | `purizaca_2023` | FB-119, nueva | No: el repositorio de la PUCP devolvió una página antirrobots; tres registros de ALICIA eran otras tesis | Completa (Roberto, 8-11-2026) | No | *Handle* y año de registro | Fichada; metadatos pendientes |
@@ -408,7 +410,7 @@ sección 4). Detalle y fuentes en `auditorias/notas/2026-11-25_bibliotecario.md`
 | Clave | Qué se hizo | Fuente consultada | Resultado | Estado |
 |---|---|---|---|---|
 | `camiz_diblasi_2013` | Tipo de entrada `@unpublished` → `@presentation` (biblatex-apa, APA 10.5). Clave, campos y `verificar` sin cambios; ningún dato nuevo | `apa.bbx` v9.17: el *driver* `unpublished` no imprime `eventtitle`; el *driver* `presentation` lo imprime con `venue` (macro `eventinfo`) | Compilado con `latexmk` (biber): «Camiz, S., & Diblasi, A. (2013). *Evolutionary principal component analysis* [Ponencia]. XLI Coloquio Argentino de Estadística, Mendoza, Argentina.» Sin citas indefinidas | Corregida la impresión; metadatos siguen con `verificar` (solo del PDF) |
-| `camiz_spada_2024` | Nuevo intento de cotejo | doi.org/10.12899/asr-2455: permiso no respondido (no se reintentó). Página de la revista (journals-crea.4science.it, artículo 2455): redirige a creajournals.crea.gov.it, permiso no respondido. DOAJ (directorio, base secundaria): título, autores «Sergio Camiz» y «Francesco Spada», vol. 49, núm. 1, DOI 10.12899/asr-2455, **fecha «Oct 2023»**, sin páginas | No confirmado en fuente oficial. **Discrepancia de año:** DOAJ fecha el número en octubre de 2023; la entrada dice 2024 (del PDF). Páginas 13–23 sin segunda fuente | Sin cambios en ficha ni `.bib` (`verificar` se mantiene); año en duda |
+| `camiz_spada_2024` | Nuevo intento de cotejo | doi.org/10.12899/asr-2455: permiso no respondido (no se reintentó). Página de la revista (journals-crea.4science.it, artículo 2455): redirige a creajournals.crea.gov.it, permiso no respondido. DOAJ (directorio, base secundaria): título, autores «Sergio Camiz» y «Francesco Spada», vol. 49, núm. 1, DOI 10.12899/asr-2455, **fecha «Oct 2023»**, sin páginas | No confirmado en fuente oficial. **Discrepancia de año:** DOAJ fecha el número en octubre de 2023; la entrada dice 2024 (del PDF). Páginas 13–23 sin segunda fuente | Sin cambios en ficha ni `.bib` (`verificar` se mantiene); año en duda. **Resuelto el 17-12-2026:** número de 2024, publicado en línea el 16-10-2023 |
 
 Para el informe (Quarto, `tesis/apa.csl`): pandoc 3.1.3 lee `@presentation` sin tipo CSL (`""`) y
 `@unpublished` con evento como `speech`; con el CSL del proyecto ambas salen igual: «… analysis.
@@ -496,7 +498,7 @@ Tarea T-1 de `asesoria/2026-12-15_adenda-plan-cierre-iteracion-3c.md`. Ningún `
 
 | Clave | Fuente consultada | Resultado | Estado |
 |---|---|---|---|
-| `winkelried_2017` | PDF oficial del BCRP (extracción asistida, por partes) e IDEAS/RePEc | Autor, título, revista, número 34, diciembre de 2017 y pp. 55–76 coinciden con la entrada de `main`. Sin volumen; DOI no visto | Metadatos verificados; ficha sin lectura íntegra. Pendiente: si la revista aplica arbitraje |
+| `winkelried_2017` | PDF oficial del BCRP (extracción asistida, por partes) e IDEAS/RePEc | Autor, título, revista, número 34, diciembre de 2017 y pp. 55–76 coinciden con la entrada de `main`. Sin volumen; DOI no visto | Metadatos verificados; ficha sin lectura íntegra. Pendiente: si la revista aplica arbitraje **17-12-2026:** texto completo leído; sigue pendiente solo el arbitraje de la revista |
 | `alcaraz_cabello_nivin_2024` | IDEAS/RePEc (base secundaria). Página del BCRP: bloqueo antirrobots. PDF oficial: permiso no respondido | Autores, título, número 2024-022 y año coinciden con la entrada de `main`, solo en base secundaria | `VERIFICAR`: cotejar con la portada del PDF. Ficha preliminar (solo resumen) |
 
 **Afirmaciones del informe por corregir o comprobar** (editor del informe, cuando se decida R-6/R-7):
@@ -535,8 +537,8 @@ ninguna marca `[VERIFICAR]`: estas filas suplen el registro, no la marca en el t
 | `03`:127 | Análisis paralelo con el percentil 95: sin cita (comentario oculto de `02`:3, Glorfeld, 1995) | Ficha, metadatos y texto; no se buscó hoy | Sin ficha: no citar |
 | `02`:298; `03`:167 | Remuestreo dentro de cada régimen: sin cita (comentario oculto de `02`:3, Paparoditis y Politis, 2002, bootstrap local). `03`:167 lo declara procedimiento propio | Ficha, metadatos y texto; comprobar que trate ese esquema. No se buscó hoy | Sin ficha: no citar |
 | `02`:298 | Künsch (1989): bootstrap por bloques móviles | Texto: si define el esquema de bloques solapados | `VERIFICAR` (fila `kunsch_1989`, arriba) |
-| `02`:11 | Winkelried (2017): seis fases obtenidas con el índice de difusión | Nada: contradice la fuente (nota del 15-12-2026) | **Corregir** (editor) |
-| `02`:11 | Winkelried (2017): indicadores «en relación bivariada con el producto» | Nada: la base no incluye el PBI | **Corregir** (editor) |
+| `02`:11 | Winkelried (2017): seis fases obtenidas con el índice de difusión | Nada: contradice la fuente (nota del 15-12-2026) | **Corregir** (editor). Confirmado con el texto completo (17-12-2026) |
+| `02`:11 | Winkelried (2017): indicadores «en relación bivariada con el producto» | Nada: la base no incluye el PBI | **Corregir** (editor). Confirmado (17-12-2026): la relación es con el ciclo de referencia |
 | `01`:31; `02`:11 | Alcaraz et al. (2024): medición univariada o bivariada | PDF: método y período. El resumen no lo dice | `VERIFICAR`; no comprobable |
 | `01`:7 y 31; `02`:11 | Alcaraz et al. (2024): sin correlación dinámica fuerte con el PBI; efectividad limitada | Respaldado por el resumen, en base secundaria | Cotejar con el PDF |
 | `01`:7 | «No puede, en consecuencia, inferirse» | Nada: es inferencia del informe, no de la obra | **Reformular** (editor) |
@@ -548,6 +550,60 @@ ninguna marca `[VERIFICAR]`: estas filas suplen el registro, no la marca en el t
 
 Fuera de esta tabla: las 27 obras citadas no se revisaron una por una; las marcas de las demás siguen en sus
 filas de arriba.
+
+### Lectura completa de Camiz y Spada y de Winkelried (17-12-2026)
+
+Texto extraído de los PDF de la editorial y del BCRP (sin figuras; fórmulas desordenadas). Detalle en las
+fichas. Ningún `.bib` se modificó (espera R-7).
+
+**Metadatos.** `camiz_spada_2024`: comprobados en el artículo. El número es de 2024 y la publicación en línea, del
+16-10-2023, lo que explicaría la fecha de DOAJ. Queda sin probar que el DOI resuelva en doi.org y, en el contenido,
+la fórmula de los pesos (p. 15). `winkelried_2017`: comprobados; falta saber si la revista aplica arbitraje.
+
+**Tesis** (`tesis_latex/capitulos/`). No cita a ninguna de las dos obras. Las filas de Camiz y Spada evalúan
+afirmaciones generales que la obra alcanza; la decisión es R-4.
+
+| Archivo:línea | Afirmación | Veredicto |
+|---|---|---|
+| `02_estado_arte.tex`:491–492 | No existe «un algoritmo EHFC publicado» | **No respaldada** tal como está: hay una EHFC publicada con ese nombre (pp. 14, 16 y 19–21). Que no haya un algoritmo *unificado* sí es compatible: el texto no describe ninguno |
+| `02_estado_arte.tex`:492–495 | La HFC y el EPCA se aplican de forma secuencial y se integran en la interpretación | Referida a otras dos obras. **No se extiende** a Camiz y Spada en lo primero (HFC en cada ventana, pp. 13 y 19); la lectura conjunta posterior sí (p. 16) |
+| `02_estado_arte.tex`:522–523 | «No existe una especificación previa» contra la cual validar una EHFC | **No respaldada** tal como está: hay procedimiento y resultados publicados (pp. 15–16 y tablas 3 y 4), aunque sin datos ni código |
+| `01_introduccion.tex`:133–135 | OC1: jerarquía completa en cada ventana, «en lugar de la aplicación secuencial […] de la literatura» | **Imprecisa:** eso es lo que hacen Camiz y Spada (pp. 13, 16 y 19) |
+| `02_estado_arte.tex`:501–502 | Las aplicaciones de la escuela fijan el ancho de manera informal | Compatible: dan consideraciones y eligen 10 años sin criterio formal (p. 15). El texto cuenta «tres» aplicaciones: revisar el número si se agrega esta |
+
+**Informe** (`tesis/informe_mmc102/` en `origin/main`, `1bb4dcb`). Solo `02_marco_teorico.md` cita estas obras;
+`01_introduccion.md` no cita a ninguna.
+
+| Archivo:línea | Afirmación | Veredicto |
+|---|---|---|
+| `02`:15 | Camiz y Spada: análisis en ventanas móviles; extensión a la HFC | **Respaldada** (pp. 13–16) |
+| `02`:15 | Camiz y Spada: intervalos «de estructura homogénea» con Fisher del primer valor propio | **Respaldada** (pp. 16–17). Matiz: homogeneidad buscada, no probada; el cuarto intervalo es muy inestable (p. 19) |
+| `02`:150 | Camiz y Spada: la correlación de todo el período es un promedio | **Respaldada** (p. 13). Que «puede no representar a ningún subperíodo» es inferencia del informe |
+| `02`:190 | Camiz y Spada: análisis «en subperíodos consecutivos» | **Imprecisa:** son ventanas solapadas que avanzan una fecha (pp. 13 y 15) |
+| `02`:220 | Camiz y Spada: dos trayectorias, valores propios y correlaciones con los ejes | **Respaldada** (p. 16) |
+| `02`:220 | Camiz y Spada: signo alineado con la ventana anterior | **Respaldada** (p. 16). Omite la advertencia de que no siempre funciona |
+| `02`:222 | Camiz y Spada: HFC por ventana con los mismos pesos; índices de los nodos y composición de los grupos | **Respaldada** (pp. 16 y 19–21) |
+| `02`:11 | Winkelried: 145 indicadores, 1992–2016, seis contracciones, cerca de la cuarta parte | **Respaldada** (pp. 55, 57 y 61) |
+| `02`:11 | Winkelried: primero los puntos de giro de cada indicador, luego la agregación | **Respaldada** (pp. 56–60) |
+| `02`:11 | Winkelried: agregación «en un índice de difusión, con el que obtiene» las fases | **No respaldada:** salen de la moda de los puntos de giro (pp. 59 y 65–66); el índice es adicional (pp. 55 y 72) |
+| `02`:11 | Winkelried: indicadores «en relación bivariada con el producto» | **Imprecisa:** la relación es con el ciclo de referencia (p. 60); el PBI no está en la base (p. 69) |
+| `02`:11 | Winkelried: la síntesis es un agregado posterior; la estructura conjunta no se modela | **Respaldada** lo primero (p. 56); lo segundo, inferencia compatible |
+
+**Informe preliminar** (`tesis/informe_preliminar_uni/informe_preliminar.md`, líneas 237, 394, 403, 405, 411, 421,
+431, 467 y 849 en `origin/main`): lo atribuido a Camiz y Spada está **respaldado** (pp. 13–19), con tres salvedades.
+
+- 403: la matriz singular con pocos meses no consta; el artículo habla de inercia suficiente (p. 15).
+- 411: «usan $\nu=3$». El artículo escribe $k=3$; la equivalencia depende de la fórmula por cotejar.
+- 467: el artículo anuncia máximos locales entre 2 y 10 (p. 16), pero informa una búsqueda de 1 a 12 (p. 17).
+
+**Cambios propuestos para el `.bib`** (al resolverse R-7): retirar `verificar` de `camiz_spada_2024` (los datos no
+cambian; convendría el nombre completo de los autores); incorporar `winkelried_2017` al `.bib` único; en
+`camiz_diblasi_2013`, considerar las actas y pp. 680–685, citadas por Camiz y Spada (p. 23).
+
+**Pesos de `camiz_diblasi_2013` (17-12-2026): parametrización identificada.** Los 15 pesos publicados en su ejemplo
+($n=15$, $k=4$) se reproducen, con sus cinco decimales, con la ecuación de pesos de la tesis y $\nu=4$: $k=\nu$.
+Pendiente del redactor LaTeX: la frase de `03_marco_teorico.tex` según la cual no se identifican. Siguen
+pendientes los datos de edición de las actas.
 
 ### Marcas `\pendiente` no bibliográficas de la tesis LaTeX y recuadros «Pendiente» del informe
 

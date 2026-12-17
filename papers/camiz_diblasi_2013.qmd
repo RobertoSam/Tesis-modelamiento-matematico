@@ -59,7 +59,7 @@ progresivos de signo son difíciles de controlar.
 | PCA en cada posición de una ventana móvil | EPCA sobre las 16 series mensuales en niveles (D1, D16) |
 | Pesos gaussianos centrados en la ventana | Pesos $\tilde\omega_u$ de la ecuación de pesos del cap. 3 (parámetro $\nu$) |
 | Con pesos uniformes, dos ventanas consecutivas difieren solo en dos observaciones | Motivo para privilegiar el centro de la ventana |
-| Pesos en [−4, 4] | La ficha **no** permite afirmar que ese intervalo sea el $\nu$ de la tesis: no se identificó la parametrización exacta |
+| Pesos en [−4, 4] | **$k=\nu$** (comprobado el 17-12-2026): los 15 pesos publicados en el ejemplo se reproducen, con sus cinco decimales, con la ecuación de pesos de la tesis y $\nu=4$ |
 | Signo de los ejes fijado por las series más correlacionadas | Problema de la orientación de los ejes entre ventanas |
 
 ## 6. Aporte a la tesis, limitaciones y diferenciación
@@ -73,8 +73,9 @@ progresivos de signo son difíciles de controlar.
 ### Limitaciones
 
 - Ponencia sin actas localizadas: fuente institucional débil; citarla con `\verificar` hasta tener los datos de edición.
-- El ejemplo es diario (bolsa de París, ventana de 15 días): no respalda el ancho de 48 meses ni otro ancho mensual.
-- La ficha no da la fórmula exacta de los pesos: la equivalencia entre «pesos en [−4, 4]» y el parámetro $\nu$ (o el *k* = 3 de Atoche Murrieta, 2022, y de Camiz y Spada, 2024) **no** está establecida.
+- El ejemplo es diario (bolsa de París, ventana de 15 observaciones; el original escribe «15 years», probable errata): no respalda el ancho de 48 meses ni otro ancho mensual.
+- **Descripción y cálculo no coinciden.** El texto describe valores equiespaciados de la normal en $[-k,k]$, lo que pondría los extremos a 4 desviaciones; los pesos publicados (0,00296 en los extremos y 0,16157 en el centro) corresponden a extremos a $4/\sqrt2\approx2{,}83$ desviaciones, es decir, a la escala $(n-1)/\sqrt2$ de `aede`. La equivalencia $k=\nu$ se apoya en los números publicados, no en la descripción (cotejo del 17-12-2026 sobre el texto extraído del PDF).
+- Que el *k* = 3 de Atoche Murrieta (2022) siga la misma parametrización **no** está establecido.
 
 ## 7. Referencias internas relevantes
 

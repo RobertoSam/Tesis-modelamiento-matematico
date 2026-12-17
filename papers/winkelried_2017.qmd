@@ -2,11 +2,10 @@
 title: "Winkelried (2017) — Cronología de los ciclos económicos en el Perú: 1992 a 2016"
 ---
 
-::: {.callout-note title="PDF oficial consultado por extracción asistida; sin lectura íntegra"}
-El bibliotecario consultó el PDF del BCRP el 15-12-2026 con una herramienta que extrae y resume el
-texto a partir de preguntas. Leyó así el resumen y partes de las secciones 1 a 4, no el artículo completo
-de corrido. Las citas entre comillas y las páginas provienen de esa extracción: hay que cotejarlas en el
-PDF antes de citarlas literalmente.
+::: {.callout-note title="Texto completo leído (17-12-2026)"}
+Ficha creada el 15-12-2026 con una extracción por partes y cotejada el 17-12-2026 con el texto íntegro de
+la versión del BCRP, extraído del PDF sin gráficos. Los metadatos, las páginas y el cuadro de puntos de giro se
+confirmaron; los cambios se indican en la sección 6.
 :::
 
 ## 1. Datos identificadores
@@ -14,10 +13,10 @@ PDF antes de citarlas literalmente.
 | Campo | Detalle |
 |---|---|
 | **Código de ficha** | FB-122 *(numeración correlativa propuesta)* |
-| **Fecha de procesamiento** | 15 de diciembre de 2026 |
+| **Fecha de procesamiento** | 15 de diciembre de 2026; cotejada el 17 de diciembre de 2026 |
 | **Procesado por** | Roberto Samaniego Salcedo (con asistencia de Claude, agente bibliotecario) |
-| **Estado de lectura** | Resumen leído y texto consultado por partes (PDF oficial, extracción asistida); sin lectura íntegra |
-| **Tipo de fuente** | Artículo de la revista del BCRP (fuente institucional) [VERIFICAR: si la revista aplica arbitraje por pares; no se vio su política editorial] |
+| **Estado de lectura** | Texto completo leído (extracción del PDF oficial, sin gráficos) |
+| **Tipo de fuente** | Artículo de la revista del BCRP (fuente institucional) [VERIFICAR: si la revista aplica arbitraje por pares; el artículo no lo dice y no se vio su política editorial] |
 
 ## 2. Referencia completa (APA 7.ª edición)
 
@@ -26,6 +25,8 @@ Winkelried, D. (2017). Cronología de los ciclos económicos en el Perú: 1992 a
 > **Verificación (15-12-2026):** autor único, título, revista, número 34, diciembre de 2017 y páginas
 > 55–76 vistos en el PDF de la editorial (bcrp.gob.pe). IDEAS/RePEc (RePEc:rbp:esteco:ree-34-03, base
 > secundaria) coincide. La revista se numera sin volumen. No se vio DOI en el PDF ni en IDEAS.
+> Reconfirmado el 17-12-2026 en el encabezado del artículo («Revista Estudios Económicos 34, 55 - 76
+> (Diciembre 2017)»).
 
 ## 3. Clasificación temática
 
@@ -43,16 +44,19 @@ actividad económica peruana. Identifica seis fases contractivas entre 1992 y 20
 80 meses (cerca del 25 % de 300), y cinco expansivas (cerca del 75 %). «Se propone, además, un índice de
 difusión que marca claramente el inicio y fin de cada una de estas fases» (p. 55).
 
-**Según las partes consultadas del texto:**
+**Según el texto completo:**
 
-- **Fechado individual (pp. 57–58).** Algoritmo de Bry y Boschan (1971), con ventana de 8 meses, duración
-  mínima de 5 meses para contracciones y 9 para expansiones, sobre el componente tendencia-ciclo del
-  filtro X-11.
+- **Fechado individual (pp. 57–58).** Algoritmo de Bry y Boschan (1971), con 8 meses a cada lado del punto
+  de giro (la ficha anterior decía «ventana de 8 meses»; el ancho es $2K$, con $K=8$), duración mínima de 5
+  meses para contracciones y 9 para expansiones, sobre el componente tendencia-ciclo del filtro X-11.
 - **Agregación (pp. 59–60, 64–65).** Estimación preliminar con la distancia mediana de Harding y Pagan
   (2006); estimación final con la moda de la densidad de los puntos de giro (Stock y Watson, 2014).
-- **Índice de difusión (p. 72).** Porcentaje de series en expansión en cada mes. Se calcula a partir de
-  las fases de las series; los puntos de giro agregados sirvieron para ordenar la concordancia, «pero no
-  para calcularlo». Las fases agregadas, a su vez, salen de las modas y no del índice.
+- **Concordancia (pp. 60–61 y 69–70).** Mide la sincronía de **cada indicador con el ciclo de referencia**;
+  70 de los 145 son significativos al 5 %.
+- **Índice de difusión (pp. 72–73).** Porcentaje de series en expansión en cada mes. Se calcula con las 145
+  series y, en la versión refinada, con las 70 concordantes, cuya señal es más clara. Los
+  puntos de giro agregados sirvieron para refinarlo, «pero no para calcularlo» (p. 72). Las fases, a su vez,
+  salen de las modas y no del índice. El autor los considera dos caras de una misma moneda (p. 72).
 - **Puntos de giro (Cuadro 1, p. 66).** Cinco picos y seis simas:
 
 | Pico | Sima | Duración de la contracción (meses) |
@@ -64,8 +68,19 @@ difusión que marca claramente el inicio y fin de cada una de estas fases» (p. 
 | 2008-06 | 2009-06 | 12 |
 | 2013-09 | 2015-12 | 27 |
 
-- **Datos.** Principalmente de la *Nota Semanal* del BCRP. Hay agregados monetarios e indicadores
-  bursátiles entre las categorías, pero el PBI no forma parte de la base y no se analiza un ciclo financiero.
+- **Duraciones.** Las cinco contracciones completas suman 74 meses y las cinco expansiones completas, 205
+  (cálculo propio con el Cuadro 1). El artículo no detalla cómo llega, con los tramos incompletos de 1992 y
+  2016, a los 75–80 y 220–225 meses del resumen. Contar enero–septiembre de 1992 como contracción y 2016 como
+  expansión daría 83 y 217: **citar las cifras del resumen**, no una suma propia.
+- **Datos (pp. 61–63).** 145 series en 10 categorías; la principal fuente es la *Nota Semanal* del BCRP. Hay
+  10 agregados monetarios y 7 series del mercado financiero, entre ellas índices de la BVL. Las series nominales se
+  deflactan.
+- **Papel del PBI.** No forma parte de la base; incluirlo deja resultados «virtualmente los mismos» (p. 69).
+  Sí están ocho series de valor agregado bruto: índices sectoriales y uno de producción industrial (p. 62). El PBI se compara después con el ciclo de
+  referencia, con concordancia media ($C=0{,}76$, p. 74), y sus tasas de crecimiento por fase figuran en el
+  Cuadro 3 (p. 74). No se analiza un ciclo financiero.
+- **Robustez declarada (p. 73).** Los puntos de giro no son sensibles a excluir indicadores ni a anchos de banda
+  de 4 a 8 meses; las pruebas no se publican.
 
 ## 5. Conceptos clave (equivalencia de dominio)
 
@@ -82,33 +97,44 @@ difusión que marca claramente el inicio y fin de cada una de estas fases» (p. 
 
 - Antecedente peruano de una cronología mensual obtenida de muchos indicadores.
 - Referencia externa para el tramo 2007–2016. Usarla como episodio de referencia sería una decisión de
-  Roberto (convención de fechado, regla 6): la base del autor incluye series del BCRP que podrían
-  coincidir con las de la tesis. [VERIFICAR: solapamiento de series; no se vio la lista completa]
+  Roberto (convención de fechado, regla 6): su base **comparte variables** con la de la tesis al menos en el índice
+  bursátil, la liquidez y el crédito (pp. 62 y 70), de modo que no es del todo independiente. El
+  artículo no publica la lista de las 145 series (el Cuadro 2 muestra 98); no se cotejaron los códigos.
 
 ### Limitaciones
 
 - Fecha el ciclo de actividad, no el financiero, y termina en 2016.
-- Según la consulta, el autor reconoce que todos los indicadores pesan igual y que los servicios están
-  subrepresentados.
-- Ficha sin lectura íntegra del texto.
+- El autor reconoce que todos los indicadores pesan igual, que predomina la manufactura y que los servicios
+  están «fuertemente subrepresentados» (p. 74).
+- También declara discutible la breve expansión de 1999 (p. 75) y más dispersa la contracción de 2013–2015
+  (pp. 66 y 68).
 
 ### Respaldo de lo que atribuye el informe MMC102 (`origin/main`, `02_marco_teorico.md`, línea 11)
 
 | Afirmación del informe | ¿Respaldada? |
 |---|---|
-| 145 indicadores mensuales, 1992–2016; seis contracciones, cerca de la cuarta parte del período | **Sí** (resumen oficial) |
-| Identifica primero los puntos de giro de cada indicador y luego los agrega | **Sí** (resumen y pp. 57–60) |
-| Los agrega «en un índice de difusión, con el que obtiene seis fases contractivas» | **No.** Las fases salen de la agregación de los puntos de giro (modas, Cuadro 1); el índice se propone «además» |
-| Cada indicador se analiza por separado «o en relación bivariada con el producto» | **Parcial.** Lo primero, sí. La relación bivariada es con el ciclo de referencia; el PBI no está en la base |
+| 145 indicadores mensuales, 1992–2016; seis contracciones, cerca de la cuarta parte del período | **Sí** (pp. 55, 57 y 61) |
+| Identifica primero los puntos de giro de cada indicador y luego los agrega | **Sí** (pp. 56–60) |
+| Los agrega «en un índice de difusión, con el que obtiene seis fases contractivas» | **No.** Las fases salen de la agregación de los puntos de giro (modas, pp. 59 y 65–66); el índice se propone «además» (p. 55) |
+| Cada indicador se analiza por separado «o en relación bivariada con el producto» | **Imprecisa.** El fechado es serie por serie; la relación bivariada es con el ciclo de referencia, no con el producto (pp. 60 y 69) |
+| «La síntesis, cuando existe, es un agregado posterior»; la estructura conjunta «no se modela» | **Sí**, lo primero («fechar luego agregar», p. 56). Lo segundo es una inferencia compatible: el artículo no estima las asociaciones entre indicadores |
 
 Redacción compatible con la fuente: «identifica los puntos de giro de cada indicador y los agrega en un
 ciclo de referencia con seis fases contractivas, que suman cerca de la cuarta parte del período; propone,
 además, un índice de difusión».
+
+### Cambios del cotejo (17-12-2026)
+
+No se halló ningún error en las fases, las duraciones, el número de indicadores ni los metadatos. Se precisó la
+ventana de Bry y Boschan, el papel del PBI (fuera de la base, pero comparado después) y el del índice de
+difusión (dos versiones), y se resolvió en parte la duda sobre el solapamiento de series.
 
 ## 7. Referencias internas relevantes
 
 | Referencia citada | Prioridad | Estado en el proyecto |
 |---|---|---|
 | Bry y Boschan (1971) | Media | Fichada (`bry_boschan_1971`) |
-| Harding y Pagan (2006) | Media | Fichada (`harding_pagan_2006`); qué obra exacta cita el autor no se cotejó |
-| Stock y Watson (2014) | Baja | Sin ficha [VERIFICAR: metadatos no vistos] |
+| Harding y Pagan (2006) | Media | Fichada (`harding_pagan_2006`); es la obra que cita el autor (p. 76) |
+| Harding y Pagan (2002) | Media | Fichada (`harding_pagan_2002`); fuente de la concordancia |
+| Artis et al. (2004) | Baja | Sin ficha; prueba de la concordancia (p. 61) |
+| Stock y Watson (2014) | Baja | Sin ficha. Según la lista del autor (p. 76): *Journal of Econometrics*, 178(P2), 368–381 [VERIFICAR: en la editorial] |

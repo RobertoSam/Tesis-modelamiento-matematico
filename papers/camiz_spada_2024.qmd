@@ -2,11 +2,11 @@
 title: "Camiz y Spada (2024) — Checking the stability of correlation of chronologies over time"
 ---
 
-::: {.callout-note title="Lectura parcial de Roberto (8-11-2026); incorporada a la rama el 24-11-2026"}
-Ficha creada en `main` (commit `63c6914`, 8-11-2026) a partir de la lectura de Roberto del PDF de la
-carpeta de Dropbox del asesor. Se incorporó a `iteracion-3c` el 24-11-2026 (bibliotecario, hallazgo
-M-03 d) y se pasó al formato de la Ficha Estándar **sin agregar contenido**. El bibliotecario no
-tuvo acceso al PDF.
+::: {.callout-note title="Texto completo leído (17-12-2026)"}
+Ficha creada en `main` (8-11-2026) a partir de la lectura parcial de Roberto y completada el 17-12-2026
+con el texto íntegro de la versión de la editorial, extraído del PDF sin figuras. **Las fórmulas
+salieron desordenadas:** la de los pesos (p. 15) debe cotejarse a la vista en el PDF. Las inferencias del
+bibliotecario se marcan como tales.
 :::
 
 ## 1. Datos identificadores
@@ -14,106 +14,160 @@ tuvo acceso al PDF.
 | Campo | Detalle |
 |---|---|
 | **Código de ficha** | FB-116 *(numeración correlativa propuesta)* |
-| **Fecha de procesamiento** | 8 de noviembre de 2026 (en `main`); incorporada a `iteracion-3c` el 24 de noviembre de 2026 |
-| **Procesado por** | Roberto Samaniego Salcedo (con asistencia de Claude); formato estándar: agente bibliotecario |
-| **Estado de lectura** | Texto leído el 8-11-2026 por Roberto: introducción, métodos (ventana móvil, pesos, EHFC, partición de períodos) y conclusiones; resultados leídos parcialmente |
-| **Tipo de fuente** | Artículo en revista (*Annals of Silvicultural Research*, CREA; indizada en DOAJ). Misma revista que `camiz_et_al_2020` |
+| **Fecha de procesamiento** | 8 de noviembre de 2026; completada el 17 de diciembre de 2026 |
+| **Procesado por** | Roberto Samaniego Salcedo (con asistencia de Claude, agente bibliotecario) |
+| **Estado de lectura** | Texto completo leído (extracción del PDF de la editorial, sin figuras y con fórmulas ilegibles) |
+| **Tipo de fuente** | Artículo arbitrado en *Annals of Silvicultural Research* (los autores agradecen a revisores anónimos, p. 22) |
 
 ## 2. Referencia completa (APA 7.ª edición)
 
-Camiz, S., & Spada, F. (2024). Checking the stability of correlation of chronologies over time: An example on *Pinus pinea* L. rings widths. *Annals of Silvicultural Research, 49*(1), 13–23. https://doi.org/10.12899/asr-2455 [VERIFICAR: año (2023 en DOAJ, 2024 en el PDF), volumen, número, páginas y DOI vistos solo en la primera página del PDF; doi.org, Crossref y la página de la revista no se pudieron abrir (24, 25 y 27-11-2026)]
+Camiz, S., & Spada, F. (2024). Checking the stability of correlation of chronologies over time: An example on *Pinus pinea* L. rings widths. *Annals of Silvicultural Research, 49*(1), 13–23. https://doi.org/10.12899/asr-2455
 
-> **Verificación (24-11-2026):**
+> **Verificación (17-12-2026), en el encabezado y la primera página del artículo:** autores (Sergio Camiz
+> y Francesco Spada), título, revista, «49(1), 2024: 13-23» y DOI 10.12899/asr-2455. Recibido el
+> 15-01-2023, aceptado el 2-10-2023 y publicado en línea el **16-10-2023**.
 >
-> - **Ficha de Roberto:** volumen 49, número 1, pp. 13–23 y DOI tomados de la primera página del PDF.
-> - **Buscador web:** la página de la revista (journals-crea.4science.it, artículo 2455, que redirige a
->   creajournals.crea.gov.it) aparece con el título exacto «Checking the stability of correlation of
->   chronologies over time: an example on Pinus pinea L. rings widths»; el identificador 2455 coincide con
->   el sufijo del DOI. DOAJ y el CRIS de la PUCP también la listan (secundarias, solo para localizar).
-> - **No visto:** doi.org/10.12899/asr-2455 y la página de la revista (permiso no respondido en la
->   sesión; no se reintentó). El volumen, el número, las páginas y el año no se cotejaron con la editorial.
+> **Año.** La revista fecha el número en 2024; ese es el año que se cita. DOAJ registra «Oct 2023», que
+> coincide con la publicación en línea: de ahí, por inferencia, la discrepancia. Queda resuelta.
 >
-> **Cotejo del 25-11-2026:** DOAJ (directorio, **base secundaria**; artículo
-> c45929613a3546edac0ae7ed00dfa63d) da título, autores «Sergio Camiz» y «Francesco Spada», vol. 49,
-> núm. 1 y DOI 10.12899/asr-2455, que coinciden con la entrada, pero fecha el número en **«Oct 2023»**
-> y no da páginas. **Discrepancia de año:** 2023 (DOAJ) frente a 2024 (primera página del PDF, según la
-> ficha de `main`: «metadatos tomados de la primera página del PDF»). doi.org y la revista: permiso no
-> respondido. CRIS de la PUCP: página antirrobots.
->
-> **Cotejo del 27-11-2026 (F0-5, plan del 26-11-2026):** sin resultado en fuente oficial.
->
-> - doi.org/10.12899/asr-2455 (WebFetch): permiso no respondido; no se reintentó.
-> - doi.org con negociación de contenido y api.crossref.org/works/10.12899/asr-2455 (`curl`): el proxy
->   de la sesión rechazó la conexión (403, política de salida); api.crossref.org con WebFetch: permiso
->   no respondido. No se reintentó.
-> - Página de la revista: journals-crea.4science.it/index.php/asr/article/view/2455 y el PDF
->   (…/article/download/2455/2227/8414) redirigen (302) a creajournals.crea.gov.it; ese dominio: permiso
->   no respondido. No se reintentó ni se buscó otra ruta.
-> - CRIS de la PUCP: otra vez la página antirrobots («Access Denied»).
-> - Dos resultados del buscador resultaron ser **otras obras**: el registro de IRIS Sapienza
->   (hdl 11573/507241) es Camiz y Roig, «Evolutionary analysis applied to tree-ring series», actas de
->   E-ICES 6 (2011), pp. 30–37 (`camiz_roig_2011`); el PDF de core.ac.uk (354494486) es
->   `camiz_et_al_2020`. Ninguno aporta datos sobre este artículo.
->
-> El año, las páginas 13–23 y el DOI siguen **sin verificar** en fuente oficial. No se cambió ningún
-> dato: solo se agregó el año a la marca `[VERIFICAR]`. Si Roberto puede abrir la página del artículo
-> en la revista, basta con el encabezado del número (volumen, número, año) y la cita que sugiere la
-> revista.
+> **No comprobado:** que el DOI resuelva en doi.org (los intentos del 24, 25 y 27-11-2026 no obtuvieron
+> acceso; constan en el registro).
 
 ## 3. Clasificación temática
 
 | Campo | Detalle |
 |---|---|
 | **Área principal** | Análisis evolutivo de la estructura de correlaciones (EPCA y HFC evolutiva, EHFC) |
-| **Área secundaria** | Partición de Fisher sobre la serie del primer valor propio; elección del número de tramos con Caliński y Harabasz |
-| **Relevancia para la tesis** | **ALTA.** Antecedente publicado de la EHFC y del procedimiento de datación que usa la tesis. **Contradice** la afirmación de la tesis de que no hay una EHFC publicada (ver la sección 6) |
+| **Área secundaria** | Partición de Fisher de la serie del primer valor propio; número de tramos con Caliński y Harabasz |
+| **Relevancia para la tesis** | **ALTA.** Antecedente publicado de una HFC evolutiva y del procedimiento de datación |
 | **Frente de la tesis al que aporta** | Frente 3 (Marco matemático) y datación (09a) |
 
 ## 4. Resumen analítico
 
-*(Texto de la ficha de Roberto, sin cambios de contenido.)*
+### Objetivo y datos
 
-Propone el análisis evolutivo conjunto con PCA y HFC: el EPCA y la **HFC evolutiva (EHFC)**, ambas
-sobre una ventana móvil de 10 años (el doble del número de series) con pesos gaussianos (k = 3),
-aplicadas a cinco cronologías de *Pinus pinea* (1925–2003). Explica los criterios para elegir el ancho
-de la ventana (sensibilidad frente a ruido, ventana mucho mayor que p, múltiplo de la periodicidad).
-Para la EHFC sigue la evolución de las inercias de los nodos y la topología de los dendrogramas
-(animación, formato Newick y distancias de Robinson-Foulds). Parte el período con el algoritmo de
-Fisher sobre la serie del primer valor propio y elige el número de intervalos con máximos locales del
-índice de Caliński y Harabasz entre 2 y 10; obtiene siete intervalos y estudia dos de ellos por
-separado.
+Propone estudiar en el tiempo las relaciones entre series que el PCA y la HFC estáticos solo resumen en
+una medida media de asociación (p. 13). Usa cinco cronologías estandarizadas de *Pinus pinea*, 1925–2003
+(79 años), las mismas de `camiz_et_al_2020` (p. 14).
+
+### Qué es la EHFC del artículo
+
+**Lo que dice el texto:**
+
+- La HFC, igual que el PCA, se ejecuta en una ventana móvil que avanza una fecha cada vez (p. 13). El EPCA
+  viene de trabajos previos; este artículo le pone en paralelo la «Evolutionary HFC (EHFC)» (p. 14).
+- La EHFC se ejecuta con las mismas opciones que el EPCA (p. 19): ventana, pesos y 70 posiciones.
+- Los resultados son los del análisis estático multiplicados por el número de ventanas, y por eso
+  necesitan una síntesis (p. 16): series de las inercias de los nodos y de sus variables representativas,
+  correlaciones con las series y topología de los dendrogramas.
+- Los dendrogramas se comparan **después** de obtenidos: animación, formato Newick (con las hojas
+  reordenadas a mano) y dos distancias de Robinson-Foulds, ponderada y sin ponderar (p. 16).
+- Los autores advierten que los nodos de igual número pueden contener series distintas según la ventana
+  (pp. 19–20).
+
+**Inferencia:** es la HFC completa aplicada por separado en cada ventana, con lectura conjunta posterior.
+El texto no describe un algoritmo que enlace las jerarquías de ventanas sucesivas ni que empareje sus
+clases. Tampoco usa el término «unificado» ni discute esa diferencia.
+
+### Ventana y pesos (p. 15)
+
+- **Consideraciones sobre el ancho $m$:** (i) quedan $n-m+1$ resultados, rotulados con la fecha central;
+  (ii) cada fecha aporta en promedio $1/m$; (iii) una ventana corta da diferencias fáciles de leer, pero
+  puede sobreponderar el ruido local; (iv) una larga atenúa el ruido, pero sus diferencias cuestan más de
+  interpretar; (v) el número de fechas debe ser mucho mayor que el de variables; (vi) si hay periodicidad,
+  conviene un múltiplo de ella.
+- **Elección:** $m=10$ años, «twice the number of the time series» (p. 15), por no haber una periodicidad
+  de referencia. No hay criterio formal ni comparación de anchos.
+- **Pesos:** parten de los números $1,\dots,m$, se transforman con la función gaussiana según un parámetro
+  $k$ y se reescalan a suma 1. Se toma $k=3$ tras cierta experimentación. Son los mismos en las 70
+  ventanas.
+- **Parametrización [VERIFICAR: fórmula de la p. 15, a la vista en el PDF].** Los fragmentos legibles dan
+  el centro $(m+1)/2$ y una escala con «$-1/\sqrt{2}$», compatibles con $(m-1)/\sqrt{2}$, la de `aede` y la
+  ecuación de pesos de la tesis; $k$ ocuparía el lugar de $\nu$. La p. 17, en cambio, habla de valores de
+  hasta 3 desviaciones estándar de la normal. **Inferencia:** ambas descripciones no equivalen. Con esa
+  escala y $k=3$, el extremo de la ventana queda a $3/\sqrt{2}\approx2{,}12$ desviaciones.
+
+### Partición del período
+
+- **Serie (p. 16):** los autores consideran adecuada la del primer valor propio, del EPCA o de la EHFC. En
+  los resultados, los cortes son los del **primer valor propio del EPCA** (leyendas de las figuras 7 y 8) y
+  se superponen a los gráficos de la EHFC; esta no se particiona por separado.
+- **Fisher:** minimiza la inercia dentro de los intervalos, con un número creciente de ellos (p. 16). No se
+  menciona una longitud mínima; un intervalo tiene tres ventanas (1944–46).
+- **Caliński y Harabasz:** elige el número de intervalos. El método anuncia máximos locales entre 2 y 10
+  (p. 16); los resultados informan una búsqueda de 1 a 12 y un máximo en 7 (p. 17). El texto no explica la
+  diferencia ni da los valores del índice.
+- **Contraste o validación:** el texto no incluye ninguno para la partición: ni distribución de referencia,
+  ni simulación, ni remuestreo, ni fechas externas. Lo más cercano es un PCA y una HFC estáticos, descriptivos, en dos
+  subperíodos (pp. 21–22).
+
+### Resultados
+
+- **Siete intervalos (p. 17):** 1930–38, 1939–43, 1944–46, 1947–64, 1965–81, 1982–87 y 1988–99, en fechas
+  centrales de ventana.
+- **Primer valor propio (p. 17):** entre 1,849 y 3,734, media de 2,566; al menos el 37 % de la inercia de la
+  ventana y como máximo el 75 %.
+- **Primer y segundo valor propio:** correlación de −0,744 (p. 18). Las correlaciones con el segundo eje
+  cambian tanto que no admiten una lectura consistente (p. 19).
+- **EHFC:** el primer valor propio del nodo superior sigue de cerca al del EPCA (p. 20). Con el umbral de
+  0,7, hay un solo grupo en 1939–42 y 1982–86 (p. 20).
+- **Topología:** 30 pares de ventanas adyacentes con topología idéntica y 27 que difieren en una rama
+  (p. 20). Los pares informados suman 70, aunque 70 ventanas solo forman 69 pares; el texto no lo explica.
+- **Subperíodos estudiados aparte (pp. 21–22):** 1930–46 y 1965–87. Son **uniones** de intervalos de Fisher
+  (1 a 3 y 5 a 6), elegidas por lectura de los resultados. Muestran estructuras distintas; el segundo, con
+  correlaciones menores.
+- El grupo de tres series hallado en 2020 no es estable: solo es claro en los primeros años (pp. 21–22).
+
+### Limitaciones que declaran los autores
+
+- La regla de signo (minimizar las diferencias cuadráticas de las correlaciones entre ventanas
+  adyacentes) no siempre da el resultado esperado (p. 16).
+- Comparar dendrogramas no es fácil, y las variaciones de los nodos *8* y *7* no se interpretan porque su
+  composición cambia (pp. 16 y 20).
+- Entre 1944 y 1964 los grupos varían tanto que la interpretación es difícil (p. 21).
+- No se estudian las causas: harían falta otros métodos y datos ambientales (p. 22).
+
+No discuten como limitación la elección del ancho, de $k$ ni del número de intervalos.
 
 ## 5. Conceptos clave (equivalencia de dominio)
 
 | Concepto del trabajo | Equivalente/aplicación en la tesis (series BCRP) |
 |---|---|
-| EHFC: HFC en cada ventana; inercias de los nodos y topología de los dendrogramas | Objetivo exploratorio condicional de la tesis (formalización de una EHFC) |
-| Ventana de 10 años = 2 × número de series | Grilla de ventanas de la tesis (D10); la regla «2p» es del artículo, no de la tesis |
-| Criterios del ancho de ventana (ruido, ventana ≫ p, múltiplo de la periodicidad) | Contraste con el criterio RV + nulo de la tesis (objetivo de ventana) |
-| Fisher sobre el primer valor propio; CH con máximos locales entre 2 y 10 | Datación de la tesis (09a) y uso del CH (D11) |
-| Pesos gaussianos (k = 3) | Pesos $\tilde\omega_u$ del cap. 3; la equivalencia con $\nu$ no está establecida |
+| EHFC: HFC en cada ventana; inercias de los nodos y topología | Objetivo exploratorio condicional OC1 |
+| Ventana de 10 años = 2 × número de series | Grilla de ventanas (D10); con 16 series, $2p$ serían 32 meses (cálculo propio, no recomendación del artículo) |
+| Consideraciones sobre el ancho | Contraste con el criterio RV + nulo de la tesis |
+| Fisher sobre el primer valor propio; máximos locales del CH | Datación (09a) y uso del CH (D11) |
+| Pesos gaussianos ($k=3$) | Pesos $\tilde\omega_u$ del cap. 3; equivalencia con $\nu$ probable, por cotejar |
+| Umbral de 0,7 para el segundo valor propio del nodo | Corte de la HFC |
 
 ## 6. Aporte a la tesis, limitaciones y diferenciación
 
 ### Aporte
 
-- Antecedente **publicado** de la HFC evolutiva. Según la ficha de Roberto, corrige la afirmación previa de que no había una EHFC publicada.
-- Antecedente del procedimiento de datación: Fisher sobre el primer valor propio y número de tramos por máximos locales del CH.
-- Da criterios explícitos (aunque no formales) para el ancho de ventana.
+- Antecedente **publicado** y arbitrado de una HFC evolutiva, con nombre, procedimiento y resultados.
+- Antecedente de la datación: Fisher sobre el primer valor propio y número de tramos con el CH.
+- Reconoce los problemas del signo de los ejes y del emparejamiento de los nodos.
 
-### Limitaciones y diferenciación
+### Hechos para la decisión R-4 (sin propuesta)
 
-- **Choque con la tesis:** `02_estado_arte.tex` (vacío 2, «No existe en la literatura revisada un algoritmo EHFC publicado») y el cierre del capítulo («no existe una especificación previa contra la cual validarla») quedan contradichos por esta ficha. El bibliotecario no corrige el texto: lo decide Roberto y lo redacta el redactor LaTeX.
-- La ficha no dice si la EHFC del artículo es un algoritmo unificado o la aplicación de la HFC en cada ventana con lectura conjunta: atribuirle solo lo que la ficha registra (seguimiento de inercias de nodos y de la topología de dendrogramas).
-- Resultados leídos parcialmente; no atribuirle cifras de resultados más allá de «siete intervalos».
-- Dominio dendrocronológico (cinco series anuales, estacionarias en lo aproximado).
+- Existe una EHFC publicada con ese nombre, que aplica la jerarquía completa en cada ventana.
+- El texto no describe un algoritmo que integre las jerarquías en el tiempo.
+- La partición no se contrasta ni se valida.
+- Publica resultados numéricos por ventana (tablas 3 y 4), no los datos ni el código.
+- El ejemplo es dendrocronológico: cinco series anuales y 70 ventanas.
+
+### Limitaciones de la ficha
+
+- No se vieron las figuras, el archivo suplementario (animación) ni las fórmulas en su forma original.
 
 ## 7. Referencias internas relevantes
 
 | Referencia citada | Prioridad | Estado en el proyecto |
 |---|---|---|
+| `camiz_diblasi_2013` (EPCA; experimentos con los pesos, p. 15) | Alta | Fichada. **Sí la cita** (pp. 14, 15 y 23) y da datos de las actas: «Trabajos Completos, XLI Coloquio Argentino de Estadística», 16–18 de octubre de 2013, Universidad de Cuyo, CD-ROM, pp. 680–685 |
 | `fisher_1958` | Alta | Fichada; texto completo leído por Roberto |
 | `calinski_harabasz_1974` | Alta | Fichada (preliminar) |
 | `camiz_et_al_2020` (HFC, mismas cronologías) | Alta | Fichada |
-| `camiz_diblasi_2013` (pesos gaussianos) | Alta | Fichada el 24-11-2026; que este artículo la cite no se comprobó |
-| Robinson y Foulds (distancia entre árboles) | Baja | Sin ficha |
+| `camiz_maulucci_roig_2010` y `camiz_roig_2011` (EPCA previo) | Alta | Fichadas |
+| Denimal (2001) y `denimal_2007` (HFC) | Alta | La de 2001, sin localizar: aquí figura como «Hierarchical Factorial Analysis», actas del 10th International Symposium on Applied Stochastic Models and Data Analysis, Compiègne, 12–15 de junio de 2001 (p. 23; dato secundario, sin páginas) |
+| Robinson y Foulds (1979, 1981) | Baja | Sin ficha |
