@@ -42,13 +42,13 @@ Camiz, S., & Diblasi, A. (2013). *Evolutionary principal component analysis* [Po
 
 ## 4. Resumen analítico
 
-*(Texto de la ficha de Roberto, sin cambios de contenido.)*
+*(Texto de la ficha de Roberto; el 19-12-2026 se corrigió el ancho de la ventana y la descripción de los pesos según el cotejo del 17-12-2026.)*
 
 Formaliza el EPCA: un PCA en cada posición de una ventana móvil, resumido en dos gráficos (evolución
 de los primeros valores propios y de las correlaciones de las series con los primeros ejes). Propone
 pesos gaussianos que dan más importancia a los meses centrales, porque con pesos uniformes la
 diferencia entre ventanas depende solo de dos observaciones. Ejemplo: diez acciones de la bolsa de
-París, 2009–2010, ventana de 15 días y pesos en [−4, 4]; los pesos gaussianos suavizan las curvas. El
+París, 2009–2010, datos diarios y una ventana de 15 observaciones (el original escribe «15 years», probable errata) y pesos gaussianos con $k=4$ (equivalente a $\nu=4$ de la tesis; el texto los describe en $[-4,4]$, pero los pesos publicados corresponden a la escala $(n-1)/\sqrt2$, ver § 6); los pesos gaussianos suavizan las curvas. El
 signo de los ejes se fija para conservar el de las series más correlacionadas, aunque los cambios
 progresivos de signo son difíciles de controlar.
 
@@ -59,7 +59,7 @@ progresivos de signo son difíciles de controlar.
 | PCA en cada posición de una ventana móvil | EPCA sobre las 16 series mensuales en niveles (D1, D16) |
 | Pesos gaussianos centrados en la ventana | Pesos $\tilde\omega_u$ de la ecuación de pesos del cap. 3 (parámetro $\nu$) |
 | Con pesos uniformes, dos ventanas consecutivas difieren solo en dos observaciones | Motivo para privilegiar el centro de la ventana |
-| Pesos en [−4, 4] | **$k=\nu$** (comprobado el 17-12-2026): los 15 pesos publicados en el ejemplo se reproducen, con sus cinco decimales, con la ecuación de pesos de la tesis y $\nu=4$ |
+| Pesos gaussianos con $k=4$ (descritos en $[-k,k]$) | **$k=\nu$** (comprobado el 17-12-2026): los 15 pesos publicados en el ejemplo se reproducen, con sus cinco decimales, con la ecuación de pesos de la tesis y $\nu=4$ |
 | Signo de los ejes fijado por las series más correlacionadas | Problema de la orientación de los ejes entre ventanas |
 
 ## 6. Aporte a la tesis, limitaciones y diferenciación
